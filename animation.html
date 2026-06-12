@@ -1,0 +1,35 @@
+<meta>
+<title>css animation example</title>
+<style>
+    box{
+        width: 100px;
+        height: 100px;
+        background-color: aqua;
+        position:relative;
+        animation-name: pi;
+        animation-duration: 10s;
+        animation-timing-function: case-in-out;
+        animation-delay: 1ms;
+    }
+
+@keyframes pi{
+    0%{
+        top:0;
+        left:0;
+        background-color:red;
+    }
+    50%{
+        top:300px;
+        left:300px;
+        background-color: aqua;
+        width: 500px;
+        height: 500px;
+    }
+    100%{
+        top:0;
+        left:0;
+        background-color: black;
+        width: 100px;
+        height: 100px;
+    }
+}

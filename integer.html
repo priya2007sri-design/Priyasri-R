@@ -1,0 +1,23 @@
+<body>
+    <input type = "text" name = " "id="a">
+    <input type = "text" name = " "id="b">
+    <input type = "text" name = " "id="val">
+
+    <div id ="result"></div>
+    <button onclick="donewithclick()">click here</button>
+<script>
+     
+     function donewithclick()
+     {
+        const a=document.getElementById("a")
+        const b=document.getElementById("b")
+        const val=document.getElementById("val")
+        const result=document.getElementById("result")
+
+        let c =parseInt(a.value)+parseInt(b.value)
+        val.value=c
+        result.textContent='result is $(a.value)+$(b.value)=$(c)'
+         
+     }
+</script>
+</body>
